@@ -690,7 +690,7 @@
   </game>
  <game>
   <game_id>455553</game_id>
-  <played>0</played>
+  <played>1</played>
   <confirmed>0</confirmed>
   <period_nr>1</period_nr>
   <round_nr>3</round_nr>
@@ -710,6 +710,42 @@
   <club_home_state>Wien</club_home_state>
   <club_away_id>418</club_away_id>
   <club_away>SC Hakoah</club_away>
+  <club_away_state>Wien</club_away_state>
+  <matches_won_home>4</matches_won_home>
+  <matches_won_away>1</matches_won_away>
+  <location>ASKÖ Sportzentrum Penzing</location>
+  <latitude>48.196632</latitude>
+  <longitude>16.297034</longitude>
+  <address>
+   <street>Marcusgasse 9</street>
+   <postal_code>1140</postal_code>
+   <city>Wien</city>
+   <latitude>48.196632</latitude>
+   <longitude>16.297034</longitude>
+  </address>
+  </game>
+ <game>
+  <game_id>455562</game_id>
+  <played>0</played>
+  <confirmed>0</confirmed>
+  <period_nr>1</period_nr>
+  <round_nr>4</round_nr>
+  <round_name />
+  <period_id>1</period_id>
+  <round_id>4</round_id>
+  <date>15.12.2026</date>
+  <time>19:00</time>
+  <team_home_id>55417</team_home_id>
+  <team_home_code>TT141</team_home_code>
+  <team_home_short_name>ASKÖ TT 14 1</team_home_short_name>
+  <team_away_id>55342</team_away_id>
+  <team_away_code>DOEB1</team_away_code>
+  <team_away_short_name>Union Döbling 1</team_away_short_name>
+  <club_home_id>423</club_home_id>
+  <club_home>ASKÖ Tischtennis Wien 14</club_home>
+  <club_home_state>Wien</club_home_state>
+  <club_away_id>394</club_away_id>
+  <club_away>Union Döbling</club_away>
   <club_away_state>Wien</club_away_state>
   <matches_won_home>0</matches_won_home>
   <matches_won_away>0</matches_won_away>

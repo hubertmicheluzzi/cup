@@ -1,6 +1,6 @@
 {
  "format": "tt-cup-wttv/1",
- "stand": "2026-11-25T15:38:44Z",
+ "stand": "2026-12-02T14:27:18Z",
  "bewerb": {
   "id": "b",
   "name": "Bewerb B",
@@ -759,7 +759,7 @@
    "heimVerein": "TT Campus Brigittenau Kontakt Wien",
    "gastVerein": "SG Post Sport Verein Wien - ASKÖ Floridsdorf",
    "gespielt": true,
-   "bestaetigt": false,
+   "bestaetigt": true,
    "punkteHeim": 4,
    "punkteGast": 3,
    "einzel": [
