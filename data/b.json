@@ -1,6 +1,6 @@
 {
  "format": "tt-cup-wttv/1",
- "stand": "2026-12-03T18:49:58Z",
+ "stand": "2026-12-04T23:56:16Z",
  "bewerb": {
   "id": "b",
   "name": "Bewerb B",
@@ -896,10 +896,12 @@
    "gastName": "Sportklub / Flötzersteig 2",
    "heimVerein": "Lehrersportverein",
    "gastVerein": "SG Sportklub - Flötzersteig",
-   "gespielt": false,
+   "gespielt": true,
    "bestaetigt": false,
-   "punkteHeim": 0,
-   "punkteGast": 0
+   "punkteHeim": 3,
+   "punkteGast": 4,
+   "einzel": [],
+   "einzelVersion": 2
   },
   {
    "gameId": 455751,
