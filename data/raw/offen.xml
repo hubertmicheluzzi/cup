@@ -185,6 +185,42 @@
   </address>
  </game>
  <game>
+  <game_id>455687</game_id>
+  <played>0</played>
+  <confirmed>0</confirmed>
+  <period_nr>1</period_nr>
+  <round_nr>4</round_nr>
+  <round_name />
+  <period_id>1</period_id>
+  <round_id>4</round_id>
+  <date>16.12.2026</date>
+  <time>19:00</time>
+  <team_home_id>55515</team_home_id>
+  <team_home_code>EDEN1</team_home_code>
+  <team_home_short_name>TTK Eden 1</team_home_short_name>
+  <team_away_id>55297</team_away_id>
+  <team_away_code>LENZ1</team_away_code>
+  <team_away_short_name>Langenzersdorf 1</team_away_short_name>
+  <club_home_id>413</club_home_id>
+  <club_home>TTK Eden</club_home>
+  <club_home_state>Wien</club_home_state>
+  <club_away_id>224</club_away_id>
+  <club_away>ATUS Langenzersdorf</club_away>
+  <club_away_state>Wien</club_away_state>
+  <matches_won_home>0</matches_won_home>
+  <matches_won_away>0</matches_won_away>
+  <location>Vereinshalle Langenzersdorf</location>
+  <latitude>48.307684</latitude>
+  <longitude>16.352675</longitude>
+  <address>
+   <street>Gertrude-Liebhart-Straße 10</street>
+   <postal_code>2103</postal_code>
+   <city>Langenzersdorf</city>
+   <latitude>48.307684</latitude>
+   <longitude>16.352675</longitude>
+  </address>
+ </game>
+ <game>
   <game_id>455689</game_id>
   <played>0</played>
   <confirmed>0</confirmed>
@@ -218,42 +254,6 @@
    <city>Wien</city>
    <latitude>48.195896</latitude>
    <longitude>16.315581</longitude>
-  </address>
- </game>
- <game>
-  <game_id>455687</game_id>
-  <played>0</played>
-  <confirmed>0</confirmed>
-  <period_nr>1</period_nr>
-  <round_nr>4</round_nr>
-  <round_name />
-  <period_id>1</period_id>
-  <round_id>4</round_id>
-  <date>17.12.2026</date>
-  <time>19:00</time>
-  <team_home_id>55515</team_home_id>
-  <team_home_code>EDEN1</team_home_code>
-  <team_home_short_name>TTK Eden 1</team_home_short_name>
-  <team_away_id>55297</team_away_id>
-  <team_away_code>LENZ1</team_away_code>
-  <team_away_short_name>Langenzersdorf 1</team_away_short_name>
-  <club_home_id>413</club_home_id>
-  <club_home>TTK Eden</club_home>
-  <club_home_state>Wien</club_home_state>
-  <club_away_id>224</club_away_id>
-  <club_away>ATUS Langenzersdorf</club_away>
-  <club_away_state>Wien</club_away_state>
-  <matches_won_home>0</matches_won_home>
-  <matches_won_away>0</matches_won_away>
-  <location>TTK Eden</location>
-  <latitude>48.248976</latitude>
-  <longitude>16.415176</longitude>
-  <address>
-   <street>An der Schanze 7</street>
-   <postal_code>1210</postal_code>
-   <city>Wien</city>
-   <latitude>48.248976</latitude>
-   <longitude>16.415176</longitude>
   </address>
  </game>
  <game>

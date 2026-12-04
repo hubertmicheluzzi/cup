@@ -1,6 +1,6 @@
 {
  "format": "tt-cup-wttv/1",
- "stand": "2026-11-25T15:38:44Z",
+ "stand": "2026-12-04T14:01:15Z",
  "bewerb": {
   "id": "offen",
   "name": "Offen",
@@ -313,6 +313,24 @@
    "punkteGast": 0
   },
   {
+   "gameId": 455687,
+   "runde": 4,
+   "rundeName": "",
+   "periode": 1,
+   "datum": "16.12.2026",
+   "zeit": "19:00",
+   "heim": "EDEN1",
+   "gast": "LENZ1",
+   "heimName": "TTK Eden 1",
+   "gastName": "Langenzersdorf 1",
+   "heimVerein": "TTK Eden",
+   "gastVerein": "ATUS Langenzersdorf",
+   "gespielt": false,
+   "bestaetigt": false,
+   "punkteHeim": 0,
+   "punkteGast": 0
+  },
+  {
    "gameId": 455689,
    "runde": 4,
    "rundeName": "",
@@ -325,24 +343,6 @@
    "gastName": "Hakoah 1",
    "heimVerein": "Lehrersportverein",
    "gastVerein": "SC Hakoah",
-   "gespielt": false,
-   "bestaetigt": false,
-   "punkteHeim": 0,
-   "punkteGast": 0
-  },
-  {
-   "gameId": 455687,
-   "runde": 4,
-   "rundeName": "",
-   "periode": 1,
-   "datum": "17.12.2026",
-   "zeit": "19:00",
-   "heim": "EDEN1",
-   "gast": "LENZ1",
-   "heimName": "TTK Eden 1",
-   "gastName": "Langenzersdorf 1",
-   "heimVerein": "TTK Eden",
-   "gastVerein": "ATUS Langenzersdorf",
    "gespielt": false,
    "bestaetigt": false,
    "punkteHeim": 0,
