@@ -1,6 +1,6 @@
 {
  "format": "tt-cup-wttv/1",
- "stand": "2026-12-05T14:24:54Z",
+ "stand": "2026-12-06T14:27:02Z",
  "bewerb": {
   "id": "b",
   "name": "Bewerb B",
@@ -934,6 +934,24 @@
    "gastName": "Olympic 1",
    "heimVerein": "ATUS Langenzersdorf",
    "gastVerein": "ASVÖ TTC Olympic Wien",
+   "gespielt": false,
+   "bestaetigt": false,
+   "punkteHeim": 0,
+   "punkteGast": 0
+  },
+  {
+   "gameId": 455754,
+   "runde": 4,
+   "rundeName": "",
+   "periode": 1,
+   "datum": "18.12.2026",
+   "zeit": "19:00",
+   "heim": "SKFL2",
+   "gast": "SKFL3",
+   "heimName": "Sportklub / Flötzersteig 2",
+   "gastName": "Sportklub / Flötzersteig 3",
+   "heimVerein": "SG Sportklub - Flötzersteig",
+   "gastVerein": "SG Sportklub - Flötzersteig",
    "gespielt": false,
    "bestaetigt": false,
    "punkteHeim": 0,
